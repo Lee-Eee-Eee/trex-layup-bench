@@ -130,7 +130,7 @@ button:focus-visible, .tasks input:focus-visible + span {
 #work:not([src]) { display: none; }
 
 @media (max-width: 690px) {
-  .toolbar { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 7px 10px; }
+  .toolbar { grid-template-columns: max-content minmax(0, 1fr); gap: 7px 10px; }
   .model-picker { width: 100%; }
   #model-button { margin-left: auto; }
   #model-menu { top: calc(100% + 49px); }
