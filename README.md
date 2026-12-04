@@ -1,4 +1,4 @@
-# SVG 动画基准
+# Terx-Layup-Bench
 
 [在线展厅](https://lee-eee-eee.github.io/trex-layup-bench/)
 
