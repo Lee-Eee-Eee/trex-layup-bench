@@ -21,7 +21,7 @@ const frame = document.getElementById("work");
 const taskInputs = Array.from(document.querySelectorAll('input[name="task"]'));
 const params = new URLSearchParams(location.search);
 const requestedModel = params.get("model");
-let task = params.get("task") === "trex" ? "trex" : "pelican";
+let task = params.get("task") === "pelican" ? "pelican" : "trex";
 let model = requestedModel === "glm-draft" ? "glm5.4" : requestedModel || models[0].id;
 
 function icon(entry) {
