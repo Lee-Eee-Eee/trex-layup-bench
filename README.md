@@ -1,6 +1,6 @@
 # SVG 动画基准
 
-[在线展厅](https://lee-eee-eee.github.io/tgai-hw2-benchmark/)
+[在线展厅](https://lee-eee-eee.github.io/trex-layup-bench/)
 
 用页面上方的题目和模型选择器切换作品。`demos/` 保存 16 份动画，页面在沙盒中直接播放这些 HTML。
 
